@@ -1,0 +1,27 @@
+# XtQuant Examples Implementation Requirements
+
+# Core dependencies
+xtquant>=1.0.0
+
+# Data processing
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Configuration management
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+hypothesis>=6.82.0
+
+# Type checking
+mypy>=1.4.0
+
+# Code quality
+black>=23.7.0
+flake8>=6.1.0
+isort>=5.12.0
+
+# Logging
+colorlog>=6.7.0

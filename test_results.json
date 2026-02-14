@@ -1,0 +1,258 @@
+{
+  "subscribe_quote": {
+    "status": "⏭️ 跳过",
+    "category": "订阅相关",
+    "error": "需要回调环境或会阻塞"
+  },
+  "subscribe_whole_quote": {
+    "status": "⏭️ 跳过",
+    "category": "订阅相关",
+    "error": "需要回调环境或会阻塞"
+  },
+  "unsubscribe_quote": {
+    "status": "⏭️ 跳过",
+    "category": "订阅相关",
+    "error": "需要回调环境或会阻塞"
+  },
+  "run": {
+    "status": "⏭️ 跳过",
+    "category": "订阅相关",
+    "error": "需要回调环境或会阻塞"
+  },
+  "subscribe_formula": {
+    "status": "⏭️ 跳过",
+    "category": "订阅相关",
+    "error": "需要回调环境或会阻塞"
+  },
+  "unsubscribe_formula": {
+    "status": "⏭️ 跳过",
+    "category": "订阅相关",
+    "error": "需要回调环境或会阻塞"
+  },
+  "get_market_data": {
+    "status": "✅ 可用",
+    "category": "数据获取",
+    "error": null,
+    "result_type": "dict"
+  },
+  "get_market_data_ex": {
+    "status": "✅ 可用",
+    "category": "数据获取",
+    "error": null,
+    "result_type": "dict"
+  },
+  "get_local_data": {
+    "status": "✅ 可用",
+    "category": "数据获取",
+    "error": null,
+    "result_type": "dict"
+  },
+  "get_full_tick": {
+    "status": "✅ 可用",
+    "category": "数据获取",
+    "error": null,
+    "result_type": "dict"
+  },
+  "get_divid_factors": {
+    "status": "✅ 可用",
+    "category": "数据获取",
+    "error": null,
+    "result_type": "DataFrame"
+  },
+  "get_full_kline": {
+    "status": "❌ 投研版专属",
+    "category": "数据获取",
+    "error": "当前客户端未支持此功能，请更新客户端或升级投研版 func:commonControl, error:{ \"error\" : { \"ErrorID\" : 300000, \"ErrorMsg\" : \"f"
+  },
+  "download_history_data": {
+    "status": "⏭️ 跳过",
+    "category": "数据下载",
+    "error": "会阻塞程序"
+  },
+  "download_history_data2": {
+    "status": "⏭️ 跳过",
+    "category": "数据下载",
+    "error": "会阻塞程序"
+  },
+  "download_history_contracts": {
+    "status": "⏭️ 跳过",
+    "category": "数据下载",
+    "error": "会阻塞程序"
+  },
+  "download_holiday_data": {
+    "status": "⏭️ 跳过",
+    "category": "数据下载",
+    "error": "会阻塞程序"
+  },
+  "download_cb_data": {
+    "status": "⏭️ 跳过",
+    "category": "数据下载",
+    "error": "会阻塞程序"
+  },
+  "download_etf_info": {
+    "status": "⏭️ 跳过",
+    "category": "数据下载",
+    "error": "会阻塞程序"
+  },
+  "call_formula": {
+    "status": "⏭️ 跳过",
+    "category": "模型相关",
+    "error": "投研版专属功能"
+  },
+  "call_formula_batch": {
+    "status": "⏭️ 跳过",
+    "category": "模型相关",
+    "error": "投研版专属功能"
+  },
+  "generate_index_data": {
+    "status": "⏭️ 跳过",
+    "category": "模型相关",
+    "error": "投研版专属功能"
+  },
+  "get_holidays": {
+    "status": "⚠️ 返回空",
+    "category": "其他查询",
+    "error": null
+  },
+  "get_trading_calendar": {
+    "status": "❌ 投研版专属",
+    "category": "其他查询",
+    "error": "当前客户端未支持此功能，请更新客户端或升级投研版 func:commonControl, error:{ \"error\" : { \"ErrorID\" : 300000, \"ErrorMsg\" : \"f"
+  },
+  "get_cb_info": {
+    "status": "⚠️ 返回空",
+    "category": "其他查询",
+    "error": null
+  },
+  "get_ipo_info": {
+    "status": "❌ 错误",
+    "category": "其他查询",
+    "error": "func:getIpoInfo, error:{ \"error\" : { \"ErrorID\" : 200005, \"ErrorMsg\" : \"未找到处理函数\" } }"
+  },
+  "get_period_list": {
+    "status": "❌ 投研版专属",
+    "category": "其他查询",
+    "error": "当前客户端未支持此功能，请更新客户端或升级投研版 func:commonControl, error:{ \"error\" : { \"ErrorID\" : 300000, \"ErrorMsg\" : \"f"
+  },
+  "get_etf_info": {
+    "status": "❌ 投研版专属",
+    "category": "其他查询",
+    "error": "当前客户端未支持此功能，请更新客户端或升级投研版 func:commonControl, error:{ \"error\" : { \"ErrorID\" : 300000, \"ErrorMsg\" : \"f"
+  },
+  "get_financial_data": {
+    "status": "✅ 可用",
+    "category": "财务数据",
+    "error": null,
+    "result_type": "dict"
+  },
+  "download_financial_data": {
+    "status": "⏭️ 跳过",
+    "category": "财务数据",
+    "error": "会阻塞程序"
+  },
+  "download_financial_data2": {
+    "status": "⏭️ 跳过",
+    "category": "财务数据",
+    "error": "会阻塞程序"
+  },
+  "get_instrument_detail": {
+    "status": "✅ 可用",
+    "category": "合约信息",
+    "error": null,
+    "result_type": "dict"
+  },
+  "get_instrument_type": {
+    "status": "✅ 可用",
+    "category": "合约信息",
+    "error": null,
+    "result_type": "dict"
+  },
+  "get_trading_dates": {
+    "status": "✅ 可用",
+    "category": "合约信息",
+    "error": null,
+    "result_type": "list"
+  },
+  "get_sector_list": {
+    "status": "✅ 可用",
+    "category": "板块管理",
+    "error": null,
+    "result_type": "list"
+  },
+  "get_stock_list_in_sector": {
+    "status": "✅ 可用",
+    "category": "板块管理",
+    "error": null,
+    "result_type": "list"
+  },
+  "download_sector_data": {
+    "status": "⏭️ 跳过",
+    "category": "板块管理",
+    "error": "会阻塞程序"
+  },
+  "create_sector_folder": {
+    "status": "⏭️ 跳过",
+    "category": "板块管理",
+    "error": "管理类函数，不测试"
+  },
+  "create_sector": {
+    "status": "⏭️ 跳过",
+    "category": "板块管理",
+    "error": "管理类函数，不测试"
+  },
+  "add_sector": {
+    "status": "⏭️ 跳过",
+    "category": "板块管理",
+    "error": "管理类函数，不测试"
+  },
+  "remove_stock_from_sector": {
+    "status": "⏭️ 跳过",
+    "category": "板块管理",
+    "error": "管理类函数，不测试"
+  },
+  "remove_sector": {
+    "status": "⏭️ 跳过",
+    "category": "板块管理",
+    "error": "管理类函数，不测试"
+  },
+  "reset_sector": {
+    "status": "⏭️ 跳过",
+    "category": "板块管理",
+    "error": "管理类函数，不测试"
+  },
+  "get_index_weight": {
+    "status": "⚠️ 返回空",
+    "category": "指数相关",
+    "error": null
+  },
+  "download_index_weight": {
+    "status": "⏭️ 跳过",
+    "category": "指数相关",
+    "error": "会阻塞程序"
+  },
+  "get_l2_quote": {
+    "status": "❌ 参数错误",
+    "category": "Level-2数据",
+    "error": "invalid stockCode: "
+  },
+  "get_l2_order": {
+    "status": "❌ 参数错误",
+    "category": "Level-2数据",
+    "error": "invalid stockCode: "
+  },
+  "get_l2_transaction": {
+    "status": "❌ 参数错误",
+    "category": "Level-2数据",
+    "error": "invalid stockCode: "
+  },
+  "get_l2_quote_aux": {
+    "status": "❌ 错误",
+    "category": "Level-2数据",
+    "error": "module 'xtquant.xtdata' has no attribute 'get_l2_quote_aux'"
+  },
+  "get_l2_order_queue": {
+    "status": "❌ 错误",
+    "category": "Level-2数据",
+    "error": "module 'xtquant.xtdata' has no attribute 'get_l2_order_queue'"
+  }
+}

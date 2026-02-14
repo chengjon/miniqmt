@@ -1,0 +1,146 @@
+{
+  "subscribe_quote": {
+    "function": "subscribe_quote",
+    "status": "✅ 可用",
+    "result_type": "int",
+    "error": null,
+    "note": "返回序列号: 1",
+    "timestamp": "2026-02-14 09:53:16"
+  },
+  "subscribe_whole_quote": {
+    "function": "subscribe_whole_quote",
+    "status": "✅ 可用",
+    "result_type": "int",
+    "error": null,
+    "note": "返回序列号: 2",
+    "timestamp": "2026-02-14 09:53:16"
+  },
+  "unsubscribe_quote": {
+    "function": "unsubscribe_quote",
+    "status": "✅ 可用",
+    "result_type": null,
+    "error": null,
+    "note": "在subscribe测试中已验证",
+    "timestamp": "2026-02-14 09:53:16"
+  },
+  "run": {
+    "function": "run",
+    "status": "⏭️ 跳过",
+    "result_type": null,
+    "error": null,
+    "note": "会永久阻塞程序",
+    "timestamp": "2026-02-14 09:53:16"
+  },
+  "subscribe_formula": {
+    "function": "subscribe_formula",
+    "status": "⏭️ 跳过",
+    "result_type": null,
+    "error": null,
+    "note": "投研版专属功能",
+    "timestamp": "2026-02-14 09:53:16"
+  },
+  "unsubscribe_formula": {
+    "function": "unsubscribe_formula",
+    "status": "⏭️ 跳过",
+    "result_type": null,
+    "error": null,
+    "note": "投研版专属功能",
+    "timestamp": "2026-02-14 09:53:16"
+  },
+  "get_market_data": {
+    "function": "get_market_data",
+    "status": "✅ 可用",
+    "result_type": "dict",
+    "error": null,
+    "note": null,
+    "timestamp": "2026-02-14 09:53:16"
+  },
+  "get_market_data_ex": {
+    "function": "get_market_data_ex",
+    "status": "✅ 可用",
+    "result_type": "dict",
+    "error": null,
+    "note": null,
+    "timestamp": "2026-02-14 09:53:16"
+  },
+  "get_local_data": {
+    "function": "get_local_data",
+    "status": "✅ 可用",
+    "result_type": "dict",
+    "error": null,
+    "note": null,
+    "timestamp": "2026-02-14 09:53:16"
+  },
+  "get_full_tick": {
+    "function": "get_full_tick",
+    "status": "✅ 可用",
+    "result_type": "dict",
+    "error": null,
+    "note": null,
+    "timestamp": "2026-02-14 09:53:16"
+  },
+  "get_divid_factors": {
+    "function": "get_divid_factors",
+    "status": "✅ 可用",
+    "result_type": "DataFrame",
+    "error": null,
+    "note": null,
+    "timestamp": "2026-02-14 09:53:16"
+  },
+  "get_full_kline": {
+    "function": "get_full_kline",
+    "status": "❌ 投研版专属",
+    "result_type": null,
+    "error": "当前客户端未支持此功能，请更新客户端或升级投研版 func:commonControl, error:{ \"error\" : { \"ErrorID\" : 300000, \"ErrorMsg\" : \"f",
+    "note": null,
+    "timestamp": "2026-02-14 09:53:16"
+  },
+  "download_history_data": {
+    "function": "download_history_data",
+    "status": "✅ 可用",
+    "result_type": null,
+    "error": null,
+    "note": "耗时0.03秒",
+    "timestamp": "2026-02-14 09:53:16"
+  },
+  "download_history_data2": {
+    "function": "download_history_data2",
+    "status": "✅ 可用",
+    "result_type": null,
+    "error": null,
+    "note": "耗时0.10秒",
+    "timestamp": "2026-02-14 09:53:16"
+  },
+  "download_history_contracts": {
+    "function": "download_history_contracts",
+    "status": "✅ 可用",
+    "result_type": null,
+    "error": null,
+    "note": "耗时0.00秒",
+    "timestamp": "2026-02-14 09:53:16"
+  },
+  "download_holiday_data": {
+    "function": "download_holiday_data",
+    "status": "❌ 错误",
+    "result_type": null,
+    "error": "当前客户端未支持此功能，请更新客户端或升级投研版 func:commonControl, error:{ \"error\" : { \"ErrorID\" : 300000, \"ErrorMsg\" : \"function not realize\" } }",
+    "note": null,
+    "timestamp": "2026-02-14 09:53:16"
+  },
+  "download_cb_data": {
+    "function": "download_cb_data",
+    "status": "✅ 可用",
+    "result_type": null,
+    "error": null,
+    "note": "耗时0.00秒",
+    "timestamp": "2026-02-14 09:53:16"
+  },
+  "download_etf_info": {
+    "function": "download_etf_info",
+    "status": "❌ 错误",
+    "result_type": null,
+    "error": "当前客户端未支持此功能，请更新客户端或升级投研版 func:commonControl, error:{ \"error\" : { \"ErrorID\" : 300000, \"ErrorMsg\" : \"function not realize\" } }",
+    "note": null,
+    "timestamp": "2026-02-14 09:53:16"
+  }
+}
